@@ -1,0 +1,32 @@
+{
+  "system": "single_agent",
+  "task_id": "dna-structure",
+  "question": "Who published the double helix structure of DNA in 1953, in which journal did it appear, and whose X-ray diffraction work provided key evidence?",
+  "answer": "Sources:\n- Nucleic acid double helix\n- Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid\n- Evolution of molecular biology",
+  "wall_seconds": 116.26,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 941,
+    "completion_tokens": 38,
+    "total_tokens": 979,
+    "model_seconds": 116.26
+  },
+  "score": {
+    "facts_found": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "facts_found_count": 0,
+    "facts_total": 4,
+    "fact_coverage": 0.0,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "dna-structure",
+    "question": "Who published the double helix structure of DNA in 1953, in which journal did it appear, and whose X-ray diffraction work provided key evidence?"
+  }
+}

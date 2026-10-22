@@ -1,0 +1,31 @@
+{
+  "system": "single_agent",
+  "task_id": "amazon-river",
+  "question": "Which river carries more water than any other river on Earth, into which ocean does it empty, and roughly how long is it?",
+  "answer": "Sources: \n- Wikipedia: [River that carries more water than any other river on Earth](https://en.wikipedia.org/wiki/River_that_carries_more_water_than_any_other_river_on_Earth)\n- Wikipedia: [River that empties into the Pacific Ocean](https://en.wikipedia.org/wiki/River_that_empties_into_the_Pacific_Ocean)\n- Wikipedia: [River that carries more water than any other river on Earth](https://en.wikipedia.org/wiki/River_that_carries_more_water_than_any_other_river_on_Earth)",
+  "wall_seconds": 28.99,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 91,
+    "completion_tokens": 111,
+    "total_tokens": 202,
+    "model_seconds": 28.99
+  },
+  "score": {
+    "facts_found": [
+      false,
+      false,
+      false
+    ],
+    "facts_found_count": 0,
+    "facts_total": 3,
+    "fact_coverage": 0.0,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "amazon-river",
+    "question": "Which river carries more water than any other river on Earth, into which ocean does it empty, and roughly how long is it?"
+  }
+}

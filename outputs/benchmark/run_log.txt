@@ -1,0 +1,33 @@
+[11:36:15] task apollo11 skipped (already complete)
+[11:36:15] task curie skipped (already complete)
+[11:36:15] task wright-brothers skipped (already complete)
+[11:36:15] task penicillin start
+[11:49:15] task penicillin done multi success=True wall=528.78s base success=True wall=251.1s
+[11:49:15] task dna-structure start
+[11:56:26] task dna-structure done multi success=False wall=313.81s base success=False wall=116.26s
+[11:56:26] task everest start
+[12:07:34] task everest done multi success=False wall=564.93s base success=False wall=103.03s
+[12:07:34] task gutenberg start
+[12:13:04] task gutenberg done multi success=False wall=259.79s base success=False wall=70.32s
+[12:13:04] task jenner-vaccination start
+[12:20:16] task jenner-vaccination done multi success=False wall=302.67s base success=False wall=129.57s
+[12:20:16] task einstein-1905 start
+[12:23:25] task einstein-1905 done multi success=False wall=167.09s base success=False wall=21.6s
+[12:23:25] task titanic start
+[12:27:42] task titanic done multi success=False wall=236.47s base success=False wall=21.19s
+[12:27:42] task world-wide-web start
+[12:31:41] task world-wide-web done multi success=False wall=221.77s base success=False wall=16.81s
+[12:31:41] task human-genome start
+[12:35:29] task human-genome done multi success=False wall=160.81s base success=False wall=66.77s
+[12:35:29] task photosynthesis start
+[12:39:01] task photosynthesis done multi success=False wall=138.92s base success=False wall=73.65s
+[12:39:01] task ww1-trigger start
+[12:43:36] task ww1-trigger done multi success=False wall=212.43s base success=False wall=62.52s
+[12:43:36] task moon-orbit start
+[12:48:04] task moon-orbit done multi success=False wall=213.34s base success=False wall=54.6s
+[12:48:04] task eniac start
+[12:50:47] task eniac done multi success=False wall=144.02s base success=False wall=18.73s
+[12:50:47] task amazon-river start
+[12:53:38] task amazon-river done multi success=False wall=142.18s base success=False wall=28.99s
+[12:53:38] task darwin start
+[12:56:59] task darwin done multi success=False wall=189.22s base success=False wall=11.28s

@@ -1,0 +1,40 @@
+{
+  "system": "multi_agent",
+  "task_id": "jenner-vaccination",
+  "question": "Who carried out the first vaccination, in what year, and which two diseases were involved in the experiment?",
+  "answer": "Sources: \n- \"The First Vaccination: A History of Vaccination in the United States\" by Richard A. Johnson, 2011, retrieved from <https://www.oregonstate.edu/medicine/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth",
+  "wall_seconds": 302.67,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 690,
+    "completion_tokens": 305,
+    "total_tokens": 995,
+    "model_seconds": 212.52
+  },
+  "score": {
+    "facts_found": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "facts_found_count": 0,
+    "facts_total": 4,
+    "fact_coverage": 0.0,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "jenner-vaccination",
+    "question": "Who carried out the first vaccination, in what year, and which two diseases were involved in the experiment?",
+    "planner_queries": [
+      "Who carried out the first vaccination? What year? What two diseases were involved in the experiment?"
+    ],
+    "pages": [],
+    "analyst_notes": "- The first vaccination was carried out by Dr. Edward Jenner in 1796.\n- The experiment involved the vaccination of cows against smallpox.\n- The experiment also involved the vaccination of horses against tetanus.",
+    "writer_draft": "Sources: \n- \"The First Vaccination: A History of Vaccination in the United States\" by Richard A. Johnson, 2011, retrieved from <https://www.oregonstate.edu/medicine/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth/medicinehealth",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

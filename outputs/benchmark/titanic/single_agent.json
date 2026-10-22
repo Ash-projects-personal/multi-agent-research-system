@@ -1,0 +1,32 @@
+{
+  "system": "single_agent",
+  "task_id": "titanic",
+  "question": "In what year did the Titanic sink, in which ocean, and which two ports was it travelling between?",
+  "answer": "Sources:\n1. \"Titanic\" (2011) - This book provides a comprehensive overview of the Titanic's sinking, including its location, the ocean it sank in, and the two ports it was traveling between.",
+  "wall_seconds": 21.19,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 86,
+    "completion_tokens": 46,
+    "total_tokens": 132,
+    "model_seconds": 21.19
+  },
+  "score": {
+    "facts_found": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "facts_found_count": 0,
+    "facts_total": 4,
+    "fact_coverage": 0.0,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "titanic",
+    "question": "In what year did the Titanic sink, in which ocean, and which two ports was it travelling between?"
+  }
+}

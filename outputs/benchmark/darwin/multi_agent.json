@@ -1,0 +1,41 @@
+{
+  "system": "multi_agent",
+  "task_id": "darwin",
+  "question": "Who wrote On the Origin of Species, in what year was it published, and what is the central mechanism of evolution it proposes?",
+  "answer": "Sources: \n- Charles Darwin, \"On the Origin of Species,\" 1859.",
+  "wall_seconds": 189.22,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 482,
+    "completion_tokens": 81,
+    "total_tokens": 563,
+    "model_seconds": 38.95
+  },
+  "score": {
+    "facts_found": [
+      true,
+      true,
+      false
+    ],
+    "facts_found_count": 2,
+    "facts_total": 3,
+    "fact_coverage": 0.667,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "darwin",
+    "question": "Who wrote On the Origin of Species, in what year was it published, and what is the central mechanism of evolution it proposes?",
+    "planner_queries": [
+      "On the Origin of Species",
+      "who wrote it",
+      "when was it published"
+    ],
+    "pages": [],
+    "analyst_notes": "- On the Origin of Species was written by Charles Darwin in 1859.\n- It was published in 1859.\n- The central mechanism of evolution it proposes is natural selection.",
+    "writer_draft": "Sources: \n- Charles Darwin, \"On the Origin of Species,\" 1859.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

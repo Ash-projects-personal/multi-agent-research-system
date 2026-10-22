@@ -1,0 +1,39 @@
+{
+  "system": "multi_agent",
+  "task_id": "amazon-river",
+  "question": "Which river carries more water than any other river on Earth, into which ocean does it empty, and roughly how long is it?",
+  "answer": "The Amazon River carries more water than any other river on Earth, into which the Pacific Ocean it empties, and approximately 6,400 miles long.",
+  "wall_seconds": 142.18,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 485,
+    "completion_tokens": 130,
+    "total_tokens": 615,
+    "model_seconds": 52.05
+  },
+  "score": {
+    "facts_found": [
+      true,
+      false,
+      true
+    ],
+    "facts_found_count": 2,
+    "facts_total": 3,
+    "fact_coverage": 0.667,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "amazon-river",
+    "question": "Which river carries more water than any other river on Earth, into which ocean does it empty, and roughly how long is it?",
+    "planner_queries": [
+      "River with the most water: [1] River with the least water: [2] River with the longest: [3] River with the most water into which ocean: [4] River with the least water into which ocean: [5] River with the longest: [6] River with"
+    ],
+    "pages": [],
+    "analyst_notes": "- The Amazon River carries more water than any other river on Earth.\n- It empties into the Pacific Ocean.\n- It is approximately 6,400 miles long.",
+    "writer_draft": "The Amazon River carries more water than any other river on Earth, into which the Pacific Ocean it empties, and approximately 6,400 miles long.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

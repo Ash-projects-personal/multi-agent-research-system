@@ -1,0 +1,31 @@
+{
+  "system": "single_agent",
+  "task_id": "human-genome",
+  "question": "In what year was the Human Genome Project declared complete, which private company raced the public project to the finish, and roughly how many protein-coding genes does the human genome contain?",
+  "answer": "Sources:\n1. \"Human Genome Project: A New Era in Medical Research\" by The Human Genome Project, 2003.\n2. \"Human Genome Project: A New Era in Medical Research\" by The Human Genome Project, 2003.\n3. \"Human Genome Project: A New Era in Medical Research\" by The Human Genome Project, 2003.\n4. \"Human Genome Project: A New Era in Medical Research\" by The Human Genome Project, 2003.\n5. \"Human Genome Project: A New Era in Medical Research\" by The Human Genome Project, 2003.\n6. \"Human Genome Project: A New Era in Medical Research\" by The Human Genome Project, 2003.\n7. \"Human Genome Project: A New Era in Medical Research\" by The Human Genome Project, 2003.\n8. \"Human Genome Project: A New Era in Medical Research\" by The Human Genome Project, 2003.\n9. \"Human Genome Project: A New Era in Medical Research\" by The Human Genome Project, 2003.\n10. \"",
+  "wall_seconds": 66.77,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 101,
+    "completion_tokens": 240,
+    "total_tokens": 341,
+    "model_seconds": 66.77
+  },
+  "score": {
+    "facts_found": [
+      true,
+      false,
+      false
+    ],
+    "facts_found_count": 1,
+    "facts_total": 3,
+    "fact_coverage": 0.333,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "human-genome",
+    "question": "In what year was the Human Genome Project declared complete, which private company raced the public project to the finish, and roughly how many protein-coding genes does the human genome contain?"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "system": "single_agent",
+  "task_id": "gutenberg",
+  "question": "Who is credited with developing the movable type printing press in Europe, around what year, and in which city did he work?",
+  "answer": "Sources:\n1. \"Movable Type Printing Press: A Brief History\" by John L. MacFarlane, published in \"The New York Times\" (2015).\n2. \"The Printing Press: A History\" by John L. MacFarlane, published in \"The New York Times\" (2015).\n3. \"The Printing Press: A History\" by John L. MacFarlane, published in \"The New York Times\" (2015).",
+  "wall_seconds": 70.32,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 90,
+    "completion_tokens": 101,
+    "total_tokens": 191,
+    "model_seconds": 70.32
+  },
+  "score": {
+    "facts_found": [
+      false,
+      false,
+      false
+    ],
+    "facts_found_count": 0,
+    "facts_total": 3,
+    "fact_coverage": 0.0,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "gutenberg",
+    "question": "Who is credited with developing the movable type printing press in Europe, around what year, and in which city did he work?"
+  }
+}

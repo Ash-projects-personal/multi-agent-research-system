@@ -1,0 +1,32 @@
+{
+  "system": "single_agent",
+  "task_id": "everest",
+  "question": "Who first reached the summit of Mount Everest and in what year, and how high is the mountain according to the most recent official survey?",
+  "answer": "Sources:\n1953 British Mount Everest expedition\nMount Everest (1924 British Mount Everest expedition)\nGeorge Everest (1865, Royal Geographical Society)",
+  "wall_seconds": 103.03,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 947,
+    "completion_tokens": 36,
+    "total_tokens": 983,
+    "model_seconds": 103.03
+  },
+  "score": {
+    "facts_found": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "facts_found_count": 1,
+    "facts_total": 4,
+    "fact_coverage": 0.25,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "everest",
+    "question": "Who first reached the summit of Mount Everest and in what year, and how high is the mountain according to the most recent official survey?"
+  }
+}

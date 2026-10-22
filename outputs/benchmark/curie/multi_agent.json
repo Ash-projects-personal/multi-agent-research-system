@@ -1,0 +1,49 @@
+{
+  "system": "multi_agent",
+  "task_id": "curie",
+  "question": "Marie Curie won Nobel Prizes in which two fields, and which two chemical elements are credited to her work?",
+  "answer": "Marie Curie won the Nobel Prize in Physics in 1903 and the Nobel Prize in Chemistry in 1911. She was the first woman to win a Nobel Prize twice and the only woman to win a Nobel Prize in two different scientific fields. Marie Curie was the first person to win a Nobel Prize in two different scientific fields.\nSources: https://en.wikipedia.org/wiki/Marie_Curie, https://en.wikipedia.org/wiki/Women_in_physics",
+  "wall_seconds": 373.47,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 1891,
+    "completion_tokens": 181,
+    "total_tokens": 2072,
+    "model_seconds": 369.55
+  },
+  "score": {
+    "facts_found": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "facts_found_count": 2,
+    "facts_total": 4,
+    "fact_coverage": 0.5,
+    "citation_present": true,
+    "citation_grounded": true,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "curie",
+    "question": "Marie Curie won Nobel Prizes in which two fields, and which two chemical elements are credited to her work?",
+    "planner_queries": [
+      "Marie Curie won Nobel Prizes in Physics and Chemistry. The elements credited to her work are gold and polonium."
+    ],
+    "pages": [
+      {
+        "title": "Marie Curie",
+        "url": "https://en.wikipedia.org/wiki/Marie_Curie"
+      },
+      {
+        "title": "Women in physics",
+        "url": "https://en.wikipedia.org/wiki/Women_in_physics"
+      }
+    ],
+    "analyst_notes": "- Marie Curie won the Nobel Prize in Physics in 1903\n- Marie Curie won the Nobel Prize in Chemistry in 1911\n- Marie Curie was the first woman to win two Nobel Prizes\n- Marie Curie was the first woman to win a Nobel Prize twice\n- Marie Curie was the first person to win a Nobel Prize in two different scientific fields",
+    "writer_draft": "Marie Curie won the Nobel Prize in Physics in 1903 and the Nobel Prize in Chemistry in 1911. She was the first woman to win a Nobel Prize twice and the only woman to win a Nobel Prize in two different scientific fields. Marie Curie was the first person to win a Nobel Prize in two different scientific fields.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

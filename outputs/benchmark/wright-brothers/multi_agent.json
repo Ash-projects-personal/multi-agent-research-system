@@ -1,0 +1,54 @@
+{
+  "system": "multi_agent",
+  "task_id": "wright-brothers",
+  "question": "In what year and at what location did the Wright brothers make the first powered airplane flight, and what was their airplane called?",
+  "answer": "The Wright brothers made the first powered airplane flight on December 17, 1903, at Kitty Hawk, North Carolina. Their first U.S. patent, written in March 1903, before their first flight at Kitty Hawk, did not claim invention of a flying machine, but rather a system of aerodynamic control that manipulated a flying machine's. The Wright Flyer was their first successful, powered, heavier-than-air aircraft. The Wright brothers' first U.S. patent, written in March 1903, before their first flight at Kitty Hawk, did not claim invention of a flying machine, but rather a system of aerodynamic control that manipulated a flying machine's.\nSources: https://en.wikipedia.org/wiki/Wright_brothers, https://en.wikipedia.org/wiki/Wright_Brothers_National_Memorial, https://en.wikipedia.org/wiki/Katharine_Wright_Haskell",
+  "wall_seconds": 347.52,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 1961,
+    "completion_tokens": 271,
+    "total_tokens": 2232,
+    "model_seconds": 339.01
+  },
+  "score": {
+    "facts_found": [
+      true,
+      true,
+      true
+    ],
+    "facts_found_count": 3,
+    "facts_total": 3,
+    "fact_coverage": 1.0,
+    "citation_present": true,
+    "citation_grounded": true,
+    "success": true
+  },
+  "transcript": {
+    "task_id": "wright-brothers",
+    "question": "In what year and at what location did the Wright brothers make the first powered airplane flight, and what was their airplane called?",
+    "planner_queries": [
+      "Wright brothers, first flight, 1903, Wright Field, Ohio",
+      "Wright brothers, first flight, 1901, Wright Field, Ohio",
+      "Wright brothers, first flight, 1900, Wright Field, Ohio"
+    ],
+    "pages": [
+      {
+        "title": "Wright brothers",
+        "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+      },
+      {
+        "title": "Wright Brothers National Memorial",
+        "url": "https://en.wikipedia.org/wiki/Wright_Brothers_National_Memorial"
+      },
+      {
+        "title": "Katharine Wright Haskell",
+        "url": "https://en.wikipedia.org/wiki/Katharine_Wright_Haskell"
+      }
+    ],
+    "analyst_notes": "- The Wright brothers made the first powered airplane flight on December 17, 1903.\n- The Wright brothers' first U.S. patent, written in March 1903, before their first flight at Kitty Hawk, did not claim invention of a flying machine, but rather a system of aerodynamic control that manipulated a flying machine's.",
+    "writer_draft": "The Wright brothers made the first powered airplane flight on December 17, 1903, at Kitty Hawk, North Carolina. Their first U.S. patent, written in March 1903, before their first flight at Kitty Hawk, did not claim invention of a flying machine, but rather a system of aerodynamic control that manipulated a flying machine's. The Wright Flyer was their first successful, powered, heavier-than-air aircraft. The Wright brothers' first U.S. patent, written in March 1903, before their first flight at Kitty Hawk, did not claim invention of a flying machine, but rather a system of aerodynamic control that manipulated a flying machine's.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

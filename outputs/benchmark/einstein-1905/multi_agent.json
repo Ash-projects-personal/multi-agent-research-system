@@ -1,0 +1,39 @@
+{
+  "system": "multi_agent",
+  "task_id": "einstein-1905",
+  "question": "In what year did Albert Einstein publish the special theory of relativity, what is the famous equation associated with it, and in which city was he living and working at the time?",
+  "answer": "Albert Einstein published the special theory of relativity in 1905. The famous equation associated with it is E=mc². Einstein was living and working in Germany at the time.",
+  "wall_seconds": 167.09,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 543,
+    "completion_tokens": 91,
+    "total_tokens": 634,
+    "model_seconds": 76.91
+  },
+  "score": {
+    "facts_found": [
+      true,
+      true,
+      false
+    ],
+    "facts_found_count": 2,
+    "facts_total": 3,
+    "fact_coverage": 0.667,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "einstein-1905",
+    "question": "In what year did Albert Einstein publish the special theory of relativity, what is the famous equation associated with it, and in which city was he living and working at the time?",
+    "planner_queries": [
+      "Albert Einstein special theory of relativity equation city"
+    ],
+    "pages": [],
+    "analyst_notes": "- Albert Einstein published the special theory of relativity in 1905.\n- The famous equation associated with it is E=mc².\n- Einstein was living and working in Germany at the time.",
+    "writer_draft": "Albert Einstein published the special theory of relativity in 1905. The famous equation associated with it is E=mc². Einstein was living and working in Germany at the time.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

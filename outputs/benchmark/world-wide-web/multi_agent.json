@@ -1,0 +1,41 @@
+{
+  "system": "multi_agent",
+  "task_id": "world-wide-web",
+  "question": "Who invented the World Wide Web, at which research institution was he working, and in what year did he propose it?",
+  "answer": "Tim Berners-Lee, a researcher at CERN, invented the World Wide Web in 1989. At CERN, he was working on the project. He proposed the World Wide Web in 1989.",
+  "wall_seconds": 221.77,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 524,
+    "completion_tokens": 126,
+    "total_tokens": 650,
+    "model_seconds": 71.5
+  },
+  "score": {
+    "facts_found": [
+      true,
+      true,
+      true
+    ],
+    "facts_found_count": 3,
+    "facts_total": 3,
+    "fact_coverage": 1.0,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "world-wide-web",
+    "question": "Who invented the World Wide Web, at which research institution was he working, and in what year did he propose it?",
+    "planner_queries": [
+      "Who invented the World Wide Web?",
+      "At which research institution was he working?",
+      "In what year did he propose it?"
+    ],
+    "pages": [],
+    "analyst_notes": "- The World Wide Web was invented by Tim Berners-Lee at CERN in 1989.\n- At CERN, Berners-Lee was working on the project.\n- He proposed the World Wide Web in 1989.",
+    "writer_draft": "Tim Berners-Lee, a researcher at CERN, invented the World Wide Web in 1989. At CERN, he was working on the project. He proposed the World Wide Web in 1989.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

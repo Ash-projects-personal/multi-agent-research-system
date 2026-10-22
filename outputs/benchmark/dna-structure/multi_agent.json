@@ -1,0 +1,49 @@
+{
+  "system": "multi_agent",
+  "task_id": "dna-structure",
+  "question": "Who published the double helix structure of DNA in 1953, in which journal did it appear, and whose X-ray diffraction work provided key evidence?",
+  "answer": "James Watson and Francis Crick published the double helix structure of DNA in 1953. The X-ray diffraction work provided key evidence for the double helix structure of DNA. Rosalind Franklin and her student Raymond Gosling took the crucial X-ray diffraction image of DNA labeled as \"Photo 51\". Maurice Wilkins, Alexander Stokes, and Herbert Wilson, and base-pairing chemical and biochemical information by Erwin Chargaff.\nSources: https://en.wikipedia.org/wiki/Nucleic_acid_double_helix, https://en.wikipedia.org/wiki/Molecular_Structure_of_Nucleic_Acids:_A_Structure_for_Deoxyribose_Nucleic_Acid",
+  "wall_seconds": 313.81,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 1977,
+    "completion_tokens": 213,
+    "total_tokens": 2190,
+    "model_seconds": 310.29
+  },
+  "score": {
+    "facts_found": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "facts_found_count": 3,
+    "facts_total": 4,
+    "fact_coverage": 0.75,
+    "citation_present": true,
+    "citation_grounded": true,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "dna-structure",
+    "question": "Who published the double helix structure of DNA in 1953, in which journal did it appear, and whose X-ray diffraction work provided key evidence?",
+    "planner_queries": [
+      "DNA double helix structure, 1953, X-ray diffraction, 1953"
+    ],
+    "pages": [
+      {
+        "title": "Nucleic acid double helix",
+        "url": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
+      },
+      {
+        "title": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+        "url": "https://en.wikipedia.org/wiki/Molecular_Structure_of_Nucleic_Acids:_A_Structure_for_Deoxyribose_Nucleic_Acid"
+      }
+    ],
+    "analyst_notes": "- James Watson and Francis Crick published the double helix structure of DNA in 1953.\n- The X-ray diffraction work provided key evidence for the double helix structure of DNA.\n- Rosalind Franklin and her student Raymond Gosling took the crucial X-ray diffraction image of DNA labeled as \"Photo 51\".\n- Maurice Wilkins, Alexander Stokes, and Herbert Wilson, and base-pairing chemical and biochemical information by Erwin Chargaff.",
+    "writer_draft": "James Watson and Francis Crick published the double helix structure of DNA in 1953. The X-ray diffraction work provided key evidence for the double helix structure of DNA. Rosalind Franklin and her student Raymond Gosling took the crucial X-ray diffraction image of DNA labeled as \"Photo 51\". Maurice Wilkins, Alexander Stokes, and Herbert Wilson, and base-pairing chemical and biochemical information by Erwin Chargaff.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

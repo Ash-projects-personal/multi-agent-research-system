@@ -1,0 +1,31 @@
+{
+  "system": "single_agent",
+  "task_id": "photosynthesis",
+  "question": "Which pigment in plants captures light for photosynthesis, which gas is taken in from the air, and which gas is released?",
+  "answer": "Sources:\n1. [1] \"Photosynthesis in Plants\" (2021) [online] Available at: https://www.thespruce.com/plants/what-are-the-photosynthetic-ingredients-of-a-plant-1194856 [Accessed 12 May 2023].\n2. [2] \"Photosynthesis in Plants\" (2021) [online] Available at: https://www.thespruce.com/plants/what-are-the-photosynthetic-ingredients-of-a-plant-1194856 [Accessed 12 May 2023].\n3. [3] \"Photosynthesis in Plants\" (2021) [online] Available at: https://www.thespruce.com/plants/what-are-the-photosynthetic-ingredients-of-a-plant-1194856 [Accessed 12 May 2023].\nSources:\n1. [1] \"Photosynthesis in Plants\" (2021) [online] Available at: https://www.thespr",
+  "wall_seconds": 73.65,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 90,
+    "completion_tokens": 240,
+    "total_tokens": 330,
+    "model_seconds": 73.65
+  },
+  "score": {
+    "facts_found": [
+      false,
+      false,
+      false
+    ],
+    "facts_found_count": 0,
+    "facts_total": 3,
+    "fact_coverage": 0.0,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "photosynthesis",
+    "question": "Which pigment in plants captures light for photosynthesis, which gas is taken in from the air, and which gas is released?"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "system": "multi_agent",
+  "task_id": "apollo11",
+  "question": "Who were the first two people to walk on the Moon, in what year did it happen, and what was the name of the lunar module that landed?",
+  "answer": "The first two people to walk on the Moon were Neil Armstrong and Buzz Aldrin. They were the first humans to walk on the lunar surface. The first human-made object to touch the Moon was Luna 2 in 1959. The last departing mission to the Moon was Chang'e 3 in 2013.\nSources: https://en.wikipedia.org/wiki/List_of_people_who_have_flown_to_the_Moon, https://en.wikipedia.org/wiki/Apollo_Lunar_Module, https://en.wikipedia.org/wiki/Lunar_Module_Eagle",
+  "wall_seconds": 293.21,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 2123,
+    "completion_tokens": 215,
+    "total_tokens": 2338,
+    "model_seconds": 284.41
+  },
+  "score": {
+    "facts_found": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "facts_found_count": 3,
+    "facts_total": 4,
+    "fact_coverage": 0.75,
+    "citation_present": true,
+    "citation_grounded": true,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "apollo11",
+    "question": "Who were the first two people to walk on the Moon, in what year did it happen, and what was the name of the lunar module that landed?",
+    "planner_queries": [
+      "First two people to walk on the Moon",
+      "Year of the first landing",
+      "Name of the lunar module"
+    ],
+    "pages": [
+      {
+        "title": "List of people who have flown to the Moon",
+        "url": "https://en.wikipedia.org/wiki/List_of_people_who_have_flown_to_the_Moon"
+      },
+      {
+        "title": "Apollo Lunar Module",
+        "url": "https://en.wikipedia.org/wiki/Apollo_Lunar_Module"
+      },
+      {
+        "title": "Lunar Module Eagle",
+        "url": "https://en.wikipedia.org/wiki/Lunar_Module_Eagle"
+      },
+      {
+        "title": "Apollo 11",
+        "url": "https://en.wikipedia.org/wiki/Apollo_11"
+      },
+      {
+        "title": "Moon landing",
+        "url": "https://en.wikipedia.org/wiki/Moon_landing"
+      },
+      {
+        "title": "Walk Two Moons",
+        "url": "https://en.wikipedia.org/wiki/Walk_Two_Moons"
+      }
+    ],
+    "analyst_notes": "- Twenty-eight people have traveled to or around the Moon, including 12 who landed and walked on the surface, 10 who orbited without landing, and seven who flew by the Moon without orbiting or landing.\n- The name of the craft gave rise to the phrase \"Apollo 11.\"\n- The name of the spacecraft that was the first crewed lunar lander flown by humans to the Moon.\n- The first human-made object to touch the Moon was Luna 2 in 1959.\n- The last departing mission to the Moon was Chang'e 3 in 2013.",
+    "writer_draft": "The first two people to walk on the Moon were Neil Armstrong and Buzz Aldrin. They were the first humans to walk on the lunar surface. The first human-made object to touch the Moon was Luna 2 in 1959. The last departing mission to the Moon was Chang'e 3 in 2013.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model_file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "machine": "x86_64 / Linux-7.0.0-39-generic-x86_64-with-glibc2.39",
+  "assumed_usd_per_vm_hour": 0.08,
+  "multi_agent": {
+    "tasks": 18,
+    "tasks_succeeded": 2,
+    "task_completion_rate": 0.111,
+    "mean_fact_coverage": 0.708,
+    "mean_wall_seconds_per_task": 267.25,
+    "total_wall_seconds": 4810.43,
+    "mean_tokens_per_task": 1264.2,
+    "total_tokens": 22755,
+    "estimated_usd_total": 0.1069,
+    "estimated_usd_per_task": 0.0059
+  },
+  "single_agent": {
+    "tasks": 18,
+    "tasks_succeeded": 1,
+    "task_completion_rate": 0.056,
+    "mean_fact_coverage": 0.278,
+    "mean_wall_seconds_per_task": 79.63,
+    "total_wall_seconds": 1433.41,
+    "mean_tokens_per_task": 505.7,
+    "total_tokens": 9102,
+    "estimated_usd_total": 0.0319,
+    "estimated_usd_per_task": 0.0018
+  }
+}

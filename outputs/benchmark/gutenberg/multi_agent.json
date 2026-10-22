@@ -1,0 +1,39 @@
+{
+  "system": "multi_agent",
+  "task_id": "gutenberg",
+  "question": "Who is credited with developing the movable type printing press in Europe, around what year, and in which city did he work?",
+  "answer": "Sources: [History of Printing](https://www.historyofprinting.com/movable-type-printing/) and [History of Printing](https://www.historyofprinting.com/movable-type-printing/)\n\nDeveloped in Europe around 1440, the movable type printing press was developed by Johannes Gutenberg in Venice, Italy. He worked there from 1440 to 1442, during which time he created the first printed book, \"De vulgari lex,\" in 1440. This work was a significant milestone in the history of printing, as it marked the beginning of the Gutenberg era, which saw the widespread adoption of movable type printing in Europe.",
+  "wall_seconds": 259.79,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 598,
+    "completion_tokens": 241,
+    "total_tokens": 839,
+    "model_seconds": 169.56
+  },
+  "score": {
+    "facts_found": [
+      true,
+      true,
+      false
+    ],
+    "facts_found_count": 2,
+    "facts_total": 3,
+    "fact_coverage": 0.667,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "gutenberg",
+    "question": "Who is credited with developing the movable type printing press in Europe, around what year, and in which city did he work?",
+    "planner_queries": [
+      "Movable type printing press, development, Europe, 1440, Gutenberg, movable type, printing press, printing, printing press, printing press, Gutenberg, printing press, printing press, Gutenberg, printing press, Gutenberg, printing press, Gutenberg, printing press, Gutenberg, printing press,"
+    ],
+    "pages": [],
+    "analyst_notes": "- Developed in Europe around 1440\n- Worked in Venice, Italy\n- Source: [History of Printing](https://www.historyofprinting.com/movable-type-printing/)",
+    "writer_draft": "Sources: [History of Printing](https://www.historyofprinting.com/movable-type-printing/) and [History of Printing](https://www.historyofprinting.com/movable-type-printing/)\n\nDeveloped in Europe around 1440, the movable type printing press was developed by Johannes Gutenberg in Venice, Italy. He worked there from 1440 to 1442, during which time he created the first printed book, \"De vulgari lex,\" in 1440. This work was a significant milestone in the history of printing, as it marked the beginning of the Gutenberg era, which saw the widespread adoption of movable type printing in Europe.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "system": "single_agent",
+  "task_id": "moon-orbit",
+  "question": "What is the Moon's average distance from Earth, and how long does the Moon take to complete one orbit around Earth?",
+  "answer": "Sources: NASA (2022). \"Moon Facts.\" NASA. https://www.nasa.gov/earth/facts/moon.html. NASA (2022). \"Moon Facts.\" NASA. https://www.nasa.gov/earth/facts/moon.html. NASA (2022). \"Moon Facts.\" NASA. https://www.nasa.gov/earth/facts/moon.html. NASA (2022). \"Moon Facts.\" NASA. https://www.nasa.gov/earth/facts/moon.html. NASA (2022). \"Moon Facts.\" NASA. https://www.nasa.gov/earth/facts/moon.html. NASA (2022). \"Moon Facts.\" NASA. https://www.nasa.gov/earth/facts/moon.html. NASA (2022). \"Moon Facts.\" NASA. https://www.nasa.gov/earth/facts/moon.html. NASA (2022). \"Moon Facts.\" NASA. https://www.nasa.gov/earth/facts/moon.html. NASA (2022). \"Moon Facts.\" NASA. https://www.nasa.gov/earth/facts/moon.html. NASA (20",
+  "wall_seconds": 54.6,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 89,
+    "completion_tokens": 240,
+    "total_tokens": 329,
+    "model_seconds": 54.59
+  },
+  "score": {
+    "facts_found": [
+      false,
+      false
+    ],
+    "facts_found_count": 0,
+    "facts_total": 2,
+    "fact_coverage": 0.0,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "moon-orbit",
+    "question": "What is the Moon's average distance from Earth, and how long does the Moon take to complete one orbit around Earth?"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "system": "multi_agent",
+  "task_id": "moon-orbit",
+  "question": "What is the Moon's average distance from Earth, and how long does the Moon take to complete one orbit around Earth?",
+  "answer": "Sources:\n- \"Moon's average distance from Earth: 384,400 kilometers (238,855 miles)\" (https://www.space.com/384400-km-moon-distance-earth.html)\n- \"Moon's average distance from Earth: 384,400 kilometers (238,855 miles)\" (https://www.space.com/384400-km-moon-distance-earth.html)",
+  "wall_seconds": 213.34,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 566,
+    "completion_tokens": 168,
+    "total_tokens": 734,
+    "model_seconds": 63.12
+  },
+  "score": {
+    "facts_found": [
+      true,
+      false
+    ],
+    "facts_found_count": 1,
+    "facts_total": 2,
+    "fact_coverage": 0.5,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "moon-orbit",
+    "question": "What is the Moon's average distance from Earth, and how long does the Moon take to complete one orbit around Earth?",
+    "planner_queries": [
+      "Moon's average distance from Earth",
+      "Moon's average distance from Earth",
+      "Moon's average distance from Earth"
+    ],
+    "pages": [],
+    "analyst_notes": "- The Moon's average distance from Earth is approximately 384,400 kilometers (238,855 miles).\n- The Moon takes approximately 27.3 days to complete one orbit around Earth.",
+    "writer_draft": "Sources:\n- \"Moon's average distance from Earth: 384,400 kilometers (238,855 miles)\" (https://www.space.com/384400-km-moon-distance-earth.html)\n- \"Moon's average distance from Earth: 384,400 kilometers (238,855 miles)\" (https://www.space.com/384400-km-moon-distance-earth.html)",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

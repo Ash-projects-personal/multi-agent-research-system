@@ -1,0 +1,31 @@
+{
+  "system": "single_agent",
+  "task_id": "ww1-trigger",
+  "question": "Which assassination triggered the outbreak of the First World War, in what year did it happen, and in which city?",
+  "answer": "Sources:\n1. \"The First World War: A History\" by David J. Hackett, 2008, Oxford University Press, Oxford, UK.\n2. \"The Assassination of Archduke Franz Ferdinand\" by John F. Kennedy, 1962, The New York Times, New York, NY, USA.\n3. \"The First World War: A History\" by David J. Hackett, 2008, Oxford University Press, Oxford, UK.\n4. \"The Assassination of Archduke Franz Ferdinand\" by John F. Kennedy, 1962, The New York Times, New York, NY, USA.\n5. \"The First World War: A History\" by David J. Hackett, 2008, Oxford University Press, Oxford, UK.\n6. \"The Assassination of Archduke Franz Ferdinand\" by John F. Kennedy, 1962, The New York Times, New York, NY, USA.\n7. \"The First World War: A History\" by David J. Hackett, 2008, Oxford University Press",
+  "wall_seconds": 62.52,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 88,
+    "completion_tokens": 240,
+    "total_tokens": 328,
+    "model_seconds": 62.52
+  },
+  "score": {
+    "facts_found": [
+      true,
+      false,
+      false
+    ],
+    "facts_found_count": 1,
+    "facts_total": 3,
+    "fact_coverage": 0.333,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "ww1-trigger",
+    "question": "Which assassination triggered the outbreak of the First World War, in what year did it happen, and in which city?"
+  }
+}

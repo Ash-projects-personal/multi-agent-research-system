@@ -1,0 +1,31 @@
+{
+  "system": "single_agent",
+  "task_id": "world-wide-web",
+  "question": "Who invented the World Wide Web, at which research institution was he working, and in what year did he propose it?",
+  "answer": "Sources:\n1. \"Who invented the World Wide Web?\" (2021) - [Source: The World Wide Web Consortium (W3C)]",
+  "wall_seconds": 16.81,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 89,
+    "completion_tokens": 32,
+    "total_tokens": 121,
+    "model_seconds": 16.81
+  },
+  "score": {
+    "facts_found": [
+      false,
+      false,
+      false
+    ],
+    "facts_found_count": 0,
+    "facts_total": 3,
+    "fact_coverage": 0.0,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "world-wide-web",
+    "question": "Who invented the World Wide Web, at which research institution was he working, and in what year did he propose it?"
+  }
+}

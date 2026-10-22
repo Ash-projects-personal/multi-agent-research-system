@@ -1,0 +1,57 @@
+{
+  "system": "multi_agent",
+  "task_id": "everest",
+  "question": "Who first reached the summit of Mount Everest and in what year, and how high is the mountain according to the most recent official survey?",
+  "answer": "The 1953 British Mount Everest expedition was the ninth mountaineering expedition to attempt the first ascent of Mount Everest, and the first confirmed to have succeeded when Tenzing Norgay and Edmund Hillary reached the summit on 29 May 1953 at 11:30 a.m. Led by Colonel John Hunt, it was organised and financed by the Joint Himalayan Committee. Edmund Hillary and Tenzing Norgay reached the summit on 29 May 1953 at 11:30 a.m. Edmund Hillary and Tenzing Norgay reached the summit on 29 May 1953 at 11:30 a.m. The 1924 British Mount Everest expedition, consisting of George Mallory and Andrew Irvine, might have reached the summit, but Mallory and Irvine perished on descent. George Everest (, EEV-rist; 4 July 1790 – 1 December 1866) was a British surveyor and geographer who served as Surveyor General of India from 1830 to 1843.\nSources: https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition, https://en.wikipedia.org/wiki/Mount_Everest, https://en.wikipedia.org/wiki/First_ascent_of_Mount_Everest",
+  "wall_seconds": 564.93,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 2385,
+    "completion_tokens": 499,
+    "total_tokens": 2884,
+    "model_seconds": 555.78
+  },
+  "score": {
+    "facts_found": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "facts_found_count": 3,
+    "facts_total": 4,
+    "fact_coverage": 0.75,
+    "citation_present": true,
+    "citation_grounded": true,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "everest",
+    "question": "Who first reached the summit of Mount Everest and in what year, and how high is the mountain according to the most recent official survey?",
+    "planner_queries": [
+      "Mount Everest first reached the summit in 1953. According to the most recent official survey, Mount Everest is 8,848 meters high."
+    ],
+    "pages": [
+      {
+        "title": "1953 British Mount Everest expedition",
+        "url": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition"
+      },
+      {
+        "title": "Mount Everest",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest"
+      },
+      {
+        "title": "First ascent of Mount Everest",
+        "url": "https://en.wikipedia.org/wiki/First_ascent_of_Mount_Everest"
+      },
+      {
+        "title": "George Everest",
+        "url": "https://en.wikipedia.org/wiki/George_Everest"
+      }
+    ],
+    "analyst_notes": "- The 1953 British Mount Everest expedition was the ninth mountaineering expedition to attempt the first ascent of Mount Everest.\n- Edmund Hillary and Tenzing Norgay reached the summit on 29 May 1953 at 11:30 a.m.\n- Mount Everest is the highest mountain on Earth above sea level.\n- The 1924 British Mount Everest expedition, consisting of George Mallory and Andrew Irvine, might have reached the summit, but Mallory and Irvine perished on descent.\n- George Everest (, EEV-rist; 4 July 1790 – 1 December 1866) was a British surveyor and geographer who served as Surveyor General of India from 1830 to 1843.\n- Sir George Everest (, EEV-rist; 4 July 1790 – 1 December 1866) was a British surveyor and geographer who served as Surveyor General of India from 1830 to 1843.",
+    "writer_draft": "The 1953 British Mount Everest expedition was the ninth mountaineering expedition to attempt the first ascent of Mount Everest, and the first confirmed to have succeeded when Tenzing Norgay and Edmund Hillary reached the summit on 29 May 1953 at 11:30 a.m. Led by Colonel John Hunt, it was organised and financed by the Joint Himalayan Committee. Edmund Hillary and Tenzing Norgay reached the summit on 29 May 1953 at 11:30 a.m. Edmund Hillary and Tenzing Norgay reached the summit on 29 May 1953 at 11:30 a.m. The 1924 British Mount Everest expedition, consisting of George Mallory and Andrew Irvine, might have reached the summit, but Mallory and Irvine perished on descent. George Everest (, EEV-rist; 4 July 1790 – 1 December 1866) was a British surveyor and geographer who served as Surveyor General of India from 1830 to 1843.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

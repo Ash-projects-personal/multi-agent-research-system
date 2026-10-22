@@ -1,0 +1,42 @@
+{
+  "system": "multi_agent",
+  "task_id": "titanic",
+  "question": "In what year did the Titanic sink, in which ocean, and which two ports was it travelling between?",
+  "answer": "Sources: \n- The Titanic sank in the year 1912.\n- It was in the Atlantic Ocean.\n- It was travelling between New York and Southampton.",
+  "wall_seconds": 236.47,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 456,
+    "completion_tokens": 83,
+    "total_tokens": 539,
+    "model_seconds": 86.24
+  },
+  "score": {
+    "facts_found": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "facts_found_count": 4,
+    "facts_total": 4,
+    "fact_coverage": 1.0,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "titanic",
+    "question": "In what year did the Titanic sink, in which ocean, and which two ports was it travelling between?",
+    "planner_queries": [
+      "Titanic sinking",
+      "Year of sinking",
+      "Titanic voyage"
+    ],
+    "pages": [],
+    "analyst_notes": "- The Titanic sank in the year 1912.\n- It was in the Atlantic Ocean.\n- It was travelling between New York and Southampton.",
+    "writer_draft": "Sources: \n- The Titanic sank in the year 1912.\n- It was in the Atlantic Ocean.\n- It was travelling between New York and Southampton.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}

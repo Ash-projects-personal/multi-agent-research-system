@@ -1,0 +1,32 @@
+{
+  "system": "single_agent",
+  "task_id": "eniac",
+  "question": "ENIAC was one of the first general purpose electronic computers. In what year was it completed, at which university was it built, and who were its two main designers?",
+  "answer": "Sources:\n1. ENIAC was completed in 1943 at the University of Pennsylvania.\n2. It was built by the Electronic Numerical Integrator and Computer (ENIAC) Corporation.\n3. Its two main designers were John von Neumann and John Mauchly.",
+  "wall_seconds": 18.73,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 100,
+    "completion_tokens": 59,
+    "total_tokens": 159,
+    "model_seconds": 18.73
+  },
+  "score": {
+    "facts_found": [
+      false,
+      true,
+      true,
+      false
+    ],
+    "facts_found_count": 2,
+    "facts_total": 4,
+    "fact_coverage": 0.5,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "eniac",
+    "question": "ENIAC was one of the first general purpose electronic computers. In what year was it completed, at which university was it built, and who were its two main designers?"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "system": "single_agent",
+  "task_id": "apollo11",
+  "question": "Who were the first two people to walk on the Moon, in what year did it happen, and what was the name of the lunar module that landed?",
+  "answer": "Sources:\n- List of people who have flown to the Moon: https://en.wikipedia.org/wiki/List_of_people_who_have_flown_to_the_Moon\n- Apollo Lunar Module: https://en.wikipedia.org/wiki/Apollo_Lunar_Module\n- Lunar Module Eagle: https://en.wikipedia.org/wiki/Lunar_Module_Eagle\n- Apollo 11: https://en.wikipedia.org/wiki/Apollo_11\n- Moon landing: https://en.wikipedia.org/wiki/Moon_landing\n- Walk Two Moons: https://en.wikipedia.org/wiki/Walk_Two_Moons",
+  "wall_seconds": 131.49,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 1077,
+    "completion_tokens": 116,
+    "total_tokens": 1193,
+    "model_seconds": 131.49
+  },
+  "score": {
+    "facts_found": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "facts_found_count": 1,
+    "facts_total": 4,
+    "fact_coverage": 0.25,
+    "citation_present": true,
+    "citation_grounded": true,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "apollo11",
+    "question": "Who were the first two people to walk on the Moon, in what year did it happen, and what was the name of the lunar module that landed?"
+  }
+}

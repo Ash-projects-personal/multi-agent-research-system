@@ -1,0 +1,31 @@
+{
+  "system": "single_agent",
+  "task_id": "wright-brothers",
+  "question": "In what year and at what location did the Wright brothers make the first powered airplane flight, and what was their airplane called?",
+  "answer": "Sources:\n- Wright brothers\n- Wright Brothers National Memorial\n- Katharine Wright Haskell",
+  "wall_seconds": 85.92,
+  "usage": {
+    "calls": 1,
+    "prompt_tokens": 968,
+    "completion_tokens": 17,
+    "total_tokens": 985,
+    "model_seconds": 85.92
+  },
+  "score": {
+    "facts_found": [
+      false,
+      false,
+      false
+    ],
+    "facts_found_count": 0,
+    "facts_total": 3,
+    "fact_coverage": 0.0,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "wright-brothers",
+    "question": "In what year and at what location did the Wright brothers make the first powered airplane flight, and what was their airplane called?"
+  }
+}

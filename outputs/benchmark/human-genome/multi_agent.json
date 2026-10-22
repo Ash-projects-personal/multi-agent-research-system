@@ -1,0 +1,39 @@
+{
+  "system": "multi_agent",
+  "task_id": "human-genome",
+  "question": "In what year was the Human Genome Project declared complete, which private company raced the public project to the finish, and roughly how many protein-coding genes does the human genome contain?",
+  "answer": "The Human Genome Project was declared complete in 2003. The private company that raced the public project to the finish was the Human Genome Project. The human genome contains approximately 20,000 protein-coding genes.",
+  "wall_seconds": 160.81,
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 570,
+    "completion_tokens": 142,
+    "total_tokens": 712,
+    "model_seconds": 70.64
+  },
+  "score": {
+    "facts_found": [
+      true,
+      false,
+      true
+    ],
+    "facts_found_count": 2,
+    "facts_total": 3,
+    "fact_coverage": 0.667,
+    "citation_present": false,
+    "citation_grounded": false,
+    "success": false
+  },
+  "transcript": {
+    "task_id": "human-genome",
+    "question": "In what year was the Human Genome Project declared complete, which private company raced the public project to the finish, and roughly how many protein-coding genes does the human genome contain?",
+    "planner_queries": [
+      "Human Genome Project, 2003, Gene, 1, 2003, Human, 1, 2003, Protein, 1, 2003"
+    ],
+    "pages": [],
+    "analyst_notes": "- The Human Genome Project was declared complete in 2003.\n- The private company that raced the public project to the finish was the Human Genome Project.\n- The human genome contains approximately 20,000 protein-coding genes.",
+    "writer_draft": "The Human Genome Project was declared complete in 2003. The private company that raced the public project to the finish was the Human Genome Project. The human genome contains approximately 20,000 protein-coding genes.",
+    "critic_ok": true,
+    "critic_note": ""
+  }
+}
